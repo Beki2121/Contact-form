@@ -1,0 +1,26 @@
+{
+  "name": "contact-form-project",
+  "version": "1.0.0",
+  "description": "A simple contact form project using Express.js",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js"
+  },
+  "dependencies": {
+    "body-parser": "^1.20.3",
+    "dotenv": "^16.5.0",
+    "express": "^4.21.2",
+    "nodemailer": "^6.10.1"
+  },
+  "success": true,
+  "message": "Message sent successfully!",
+  "data":
+   {
+    "name": "John Doe",
+    "email": "johndoe@example.com",
+    "subject": "Inquiry about services",
+    "message": "I would like to know more about your services."},
+  "author": "",
+  "license": "ISC",
+  "keywords": []
+}
